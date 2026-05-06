@@ -1,2 +1,6 @@
 # Real-Time-Target-Detection-in-Thermal-Imaging-Systems
-Project
+This project presents a deep learning-based real-time target detection system for thermal imaging, designed to operate on live thermal video feeds. The approach leverages convolutional neural networks (CNNs) along with state-of-the-art object detection frameworks such as Faster R-CNN and YOLO to identify and localize targets in low-visibility conditions where conventional imaging fails.
+
+A custom thermal dataset was created through image collection and annotation, enabling effective training and validation of detection models. The pipeline includes image pre-processing, feature extraction, and model inference optimized for thermal characteristics. While Faster R-CNN provides high detection accuracy through region-based proposals, the system transitions to YOLO for real-time performance due to its single-stage detection capability and faster inference speed.
+
+The implemented solution demonstrates reliable detection performance on thermal imagery with high accuracy and real-time feasibility, making it suitable for applications such as surveillance, defense systems, and autonomous monitoring under challenging environmental conditions.
